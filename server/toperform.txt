@@ -1,0 +1,6 @@
+Express js and mongo db
+
+post/shorturl/ accept long url and return the shortened url
+Get/:shortId - redirect to original url and inc acess count
+patch:/:shortId Allow updating long url or acess count 
+
